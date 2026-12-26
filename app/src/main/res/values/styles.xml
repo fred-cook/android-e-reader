@@ -1,0 +1,7 @@
+<resources>
+    <item type="id" name="pages"/>
+    <style name="ReaderTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorAccent">#426953</item>
+        <item name="android:windowBackground">#FAF5E9</item>
+    </style>
+</resources>

@@ -1,0 +1,16 @@
+.gradle/
+.idea/
+.kotlin/
+build/
+local.properties
+*.apk
+*.jks
+*.keystore
+*.epub
+build.log
+
+# Local publishing helper and private workspace files
+/publish.sh
+/.aws/
+/.codex/
+/.agents/
